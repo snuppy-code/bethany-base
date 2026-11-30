@@ -24,8 +24,6 @@
       firefox
       bitwarden-desktop
       tutanota-desktop
-      vesktop
-      gajim
       (signal-desktop.override {
         commandLineArgs = "--password-store=\"gnome-libsecret\"";
       })
@@ -79,5 +77,7 @@
       inputs.slon.packages.${pkgs.system}.default
       inputs.sable.packages.${pkgs.system}.sable-desktop
       pkgs-unstable.nextcloud-client
+      pkgs-unstable.vesktop
+      pkgs-unstable.gajim
     ];
 }
