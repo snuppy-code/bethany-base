@@ -10,6 +10,7 @@
     "com.modrinth.ModrinthApp"
     "org.deskflow.deskflow"
     "app.zen_browser.zen"
+    "io.github.phase1geo.textshine"
   ];
 
   services.flatpak.update.auto = {
