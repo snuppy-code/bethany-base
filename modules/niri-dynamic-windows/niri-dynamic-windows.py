@@ -51,7 +51,10 @@ class Rule:
 # Write your rules here. One Rule() = one window-rule {}.
 RULES = [
     # window-rule {} with one match.
-    Rule([Match(title="Bitwarden", app_id="firefox")]),
+    Rule([
+        Match(title=r"Extension: \(Bitwarden", app_id="zen")
+    ]),
+    #"Extension: (Bitwarden Password Manager) - Bitwarden — Zen Browser",
     # window-rule {} with one match and one exclude.
     # Rule(
     #     [Match(title="rs")],
