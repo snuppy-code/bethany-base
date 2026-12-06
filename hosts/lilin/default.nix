@@ -29,6 +29,7 @@
           ../../modules-hm/ashell.nix
           ../../modules-hm/syncthing.nix
           ../../modules-hm/sops.nix
+          ../../modules-hm/mime.nix
         ];
       };
     }

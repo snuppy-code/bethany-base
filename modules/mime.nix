@@ -8,6 +8,8 @@
   #name = "zen_browser.zen.desktop"; # tried
   name = "zen.desktop";
 in {
+  # pretty sure this module doesn't achieve anything.
+
   xdg.mime.defaultApplications = {
     "application/pdf" = name;
     "text/html" = name;
