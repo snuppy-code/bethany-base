@@ -12,6 +12,7 @@
 
       readest
       cozy
+      cobang
       kitty
       prusa-slicer
       yubioath-flutter
