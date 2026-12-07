@@ -5,6 +5,7 @@
   ...
 }: {
   home.packages = with pkgs; [
+    cobang
     geteduroam
     #geteduroam-cli
   ];
