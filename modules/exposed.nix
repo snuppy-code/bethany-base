@@ -1,5 +1,6 @@
 {
   pkgs,
+  pkgs-unstable,
   inputs,
   ...
 }: {
@@ -9,6 +10,7 @@
     22 # ssh on tailscale only
   ];
   services.openssh = {
+    package = pkgs-unstable.openssh;
     enable = true;
     openFirewall = false;
     settings = {
