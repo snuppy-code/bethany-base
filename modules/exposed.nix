@@ -21,5 +21,5 @@
   };
 
   # todo replace with something dynamically changing
-  users.motd = "God's in his heaven, all's right with the world."; # NGE reference !!!
+  users.motd = "You think a lot about neural bleed.";
 }
